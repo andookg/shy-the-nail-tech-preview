@@ -1,0 +1,164 @@
+{
+  "slug": "shy-the-nail-tech",
+  "name": "Shy the Nail Tech",
+  "shortName": "Shy",
+  "displayBrand": "Shy the Nail Tech",
+  "tagline": "Your Nail Bestie",
+  "bioLine": "Not just a nail tech, your nail bestie!",
+  "heroLabel": "Gel & builder gel nail tech \u00b7 Red Deer, AB",
+  "intro": "Your friendly neighbourhood nail tech in Red Deer. Builder gel, gel manicures, cat eye and the seasonal sets you keep screenshotting, done 1:1 by a nail tech who actually feels like your bestie.",
+  "status": "Currently accepting new clients \u00b7 Evenings & select weekends",
+  "city": "Red Deer, Alberta",
+  "address": "Red Deer, AB \u00b7 [studio address shared when you book]",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Red+Deer+Alberta",
+  "phone": "",
+  "email": "shythenailtech@gmail.com",
+  "bookingUrl": "https://ig.me/m/shythenailtech",
+  "bookingNote": "Booking is by Instagram DM or email for now. [Online booking link: to add if Shy uses one]",
+  "instagram": "https://www.instagram.com/shythenailtech/",
+  "instagramHandle": "@shythenailtech",
+  "tiktok": "https://www.tiktok.com/@shythenailtech",
+  "facebook": "https://www.facebook.com/profile.php?id=61573565882035",
+  "hoursSummary": "Evenings and select weekends",
+  "hours": [
+    [
+      "Mon",
+      "[evening hours to confirm]"
+    ],
+    [
+      "Tue",
+      "[evening hours to confirm]"
+    ],
+    [
+      "Wed",
+      "[evening hours to confirm]"
+    ],
+    [
+      "Thu",
+      "[evening hours to confirm]"
+    ],
+    [
+      "Fri",
+      "[evening hours to confirm]"
+    ],
+    [
+      "Sat",
+      "[select weekends]"
+    ],
+    [
+      "Sun",
+      "[select weekends]"
+    ]
+  ],
+  "builder": {
+    "label": "What everyone's asking for",
+    "title": "Builder gel, done right",
+    "lead": "More and more of Shy's clients are moving to builder gel, and it's easy to see why.",
+    "points": [
+      [
+        "Strength on your own nails",
+        "A structured gel overlay that adds strength to your natural nails, without extensions."
+      ],
+      [
+        "Shape that lasts",
+        "Built with a proper apex so your set keeps its shape between appointments."
+      ],
+      [
+        "A blank canvas",
+        "Wear it clean and glossy, or top it with cat eye, French or full nail art."
+      ]
+    ],
+    "price": "[builder gel price, to confirm]",
+    "fill": "[fill / rebalance price & timing, to confirm]"
+  },
+  "services": [
+    {
+      "name": "Builder gel overlay",
+      "desc": "Strength and structure on your natural nails. Clients' current favourite.",
+      "price": "[price]"
+    },
+    {
+      "name": "Builder gel fill",
+      "desc": "Keep your builder set fresh and balanced. [confirm if offered]",
+      "price": "[price]"
+    },
+    {
+      "name": "Gel manicure",
+      "desc": "Glossy, long-wearing gel colour in any shade, from nudes to deep wine.",
+      "price": "[price]"
+    },
+    {
+      "name": "Cat eye & magnetic gel",
+      "desc": "That champagne cat eye shimmer that moves when you do.",
+      "price": "[price]"
+    },
+    {
+      "name": "Nail art & seasonal sets",
+      "desc": "Cheetah, under-the-sea, birthday sets, French and hand-drawn details. [art add-on pricing, to confirm]",
+      "price": "[price]"
+    },
+    {
+      "name": "Removal",
+      "desc": "Gentle soak-off or removal before your new set. [confirm]",
+      "price": "[price]"
+    }
+  ],
+  "feature": {
+    "label": "The set everyone's talking about",
+    "title": "Bridgerton wine nails",
+    "desc": "Deep, glossy wine on a soft almond shape. Very Bridgerton, very \"your Grace\". And the wine keeps pouring: \"Wine, please \ud83c\udf77\"",
+    "img": "img/wine-1.jpg",
+    "img2": "img/wine-2.jpg",
+    "url": "https://www.instagram.com/p/DgGrDjQkZg_/"
+  },
+  "gallery": [
+    {
+      "img": "img/wine-2.jpg",
+      "cap": "Wine, please \ud83c\udf77",
+      "url": "https://www.instagram.com/p/DgGrDjQkZg_/"
+    },
+    {
+      "img": "img/champagne-cat-eye-1.jpg",
+      "cap": "Champagne cat eye. Miss girl went to Vegas \ud83d\ude0f",
+      "url": "https://www.instagram.com/p/DgAh79GlspQ/"
+    },
+    {
+      "img": "img/cheetah-1.jpg",
+      "cap": "CHEETAAAAAH \ud83d\udc06 (iykyk)",
+      "url": "https://www.instagram.com/p/Df8UcBemw0p/"
+    },
+    {
+      "img": "img/birthday.jpg",
+      "cap": "These birthday nails were EVERYTHING \ud83e\udd0d",
+      "url": "https://www.instagram.com/p/Dfs7AG3kTAt/"
+    },
+    {
+      "img": "img/under-the-sea-1.jpg",
+      "cap": "UNDAAA DA SEAAA \ud83e\udddc\ud83c\udffd\u200d\u2640\ufe0f",
+      "url": "https://www.instagram.com/p/DgQ_RqbFgUQ/"
+    },
+    {
+      "img": "img/cheetah-2.jpg",
+      "cap": "Fall nails, Red Deer style",
+      "url": "https://www.instagram.com/p/Df8UcBemw0p/"
+    }
+  ],
+  "special": {
+    "label": "Now on",
+    "title": "The big 2027 giveaway",
+    "desc": "Every Saturday till the end of the year, Shy posts new ways to earn bonus entries. Share a different nail photo from @shythenailtech to your Instagram Story and tag her: every photo = 1 extra entry. Private account? DM her a screenshot.",
+    "img": "img/giveaway-2027.jpg",
+    "price": "[prize details, to confirm]",
+    "dates": "Bonus entries every Saturday until Dec 31",
+    "cta": "Enter on Instagram",
+    "url": "https://www.instagram.com/p/DgAkP2cFCGS/"
+  },
+  "about": "Shy is a Red Deer nail tech who believes a nail appointment should feel like catching up with your bestie. Clean prep, glossy gel, builder gel for strength, and a little bit of fun on every set, from champagne cat eye to cheetah print. [Shy's story, training & certifications: to add in her words.]",
+  "aboutHeading": "not just a nail tech",
+  "reviewsNote": "[Client reviews: to be added with permission]",
+  "accent": "#7b1e34",
+  "maker": {
+    "name": "ShapedSI",
+    "url": "https://shapedsi.ca"
+  }
+}
